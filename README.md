@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**omkarpawar3920/omkarpawar3920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Omkar Pawar 👋
 
-Here are some ideas to get you started:
+### Java Full Stack Developer | B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate Computer Science student interested in building modern, scalable and user-friendly web applications.
+
+- 🎓 Pursuing B.Tech in Computer Science and Engineering
+- 💻 Focused on Java Full Stack Development
+- 🌱 Currently learning Spring Boot and backend development
+- 🚀 Building practical projects to improve my development skills
+- 🎯 Goal: Become a professional Java Full Stack Developer
+
+### 🛠️ Technical Skills
+
+**Languages:** Java, JavaScript, HTML, CSS
+
+**Backend:** Spring Boot, JDBC
+
+**Database:** MySQL
+
+**Tools:** Git, GitHub, VS Code, IntelliJ IDEA
+
+### 🚀 Projects
+
+- **Personal Portfolio** – My professional portfolio website.
+- **Capacitix** – A student competency management application.
+- **Student Task Manager** – A web application for managing student tasks.
+
+### 🌐 Connect With Me
+
+- Portfolio: https://omkarpawar3920.github.io/my-portfolio/
+- GitHub: https://github.com/omkarpawar3920
+- LinkedIn: https://www.linkedin.com/in/omkar-pawar-595428329/
+- Email: omkarpawar3920@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
